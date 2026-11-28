@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ronit’s Café – Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:wght@500;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf5e6;--card:#fffdf7;--ink:#2b1620;--mut:#7d6a5c;--line:#e3d2a8;--acc:#7a1530;--on:#fff3d6;--gold:#b8892b;--wa:#1faa59;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--disp:"Cinzel","Trajan Pro",Georgia,serif;--pf:"Playfair Display",Georgia,serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#150c14;--card:#22121f;--ink:#f6ead0;--mut:#b9a58a;--line:#4a3320;--acc:#d9b25a;--on:#1a0d16;--gold:#d9b25a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#150c14;--card:#22121f;--ink:#f6ead0;--mut:#b9a58a;--line:#4a3320;--acc:#d9b25a;--on:#1a0d16;--gold:#d9b25a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;font-weight:500;padding-bottom:96px}
+header{position:relative;text-align:center;padding:26px 16px 18px;color:#f6e3b0;background:radial-gradient(120% 90% at 50% 0,#8c1b3b 0,#4e0d22 60%,#2d0614 100%);border-bottom:3px double #d9b25a}
+#th{position:absolute;top:12px;right:12px;border:1px solid #d9b25a;background:rgba(0,0,0,.25);color:#f6e3b0;font-family:var(--disp);font-size:12px;border-radius:20px;padding:6px 12px;cursor:pointer}
+.crest{font-size:26px;color:#d9b25a;line-height:1}
+h1{font-family:var(--disp);font-weight:700;font-size:30px;margin:6px 0 2px;letter-spacing:2px;color:#f6e3b0}
+.sub{font-family:var(--disp);font-size:11px;letter-spacing:3px;color:#d9b25a;text-transform:uppercase}
+.orn{margin:10px auto;color:#d9b25a;font-size:14px;letter-spacing:8px}
+.tb{display:flex;align-items:center;justify-content:center;gap:10px;font-family:var(--disp);font-size:13px;letter-spacing:1px}
+.tb input{width:70px;padding:8px;border:1.5px solid #d9b25a;border-radius:8px;background:#fffdf7;color:#2b1620;font-family:var(--pf);font-size:17px;text-align:center}
+.tools{display:flex;gap:8px;padding:12px 16px 4px}
+.tools input{flex:1;min-width:0;padding:11px 14px;border:1.5px solid var(--line);border-radius:24px;background:var(--card);color:var(--ink);font-family:var(--serif);font-size:18px}
+#vg{border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-family:var(--disp);font-size:12px;border-radius:24px;padding:0 14px;cursor:pointer;white-space:nowrap}
+#vg.on{background:#1b9a4b;border-color:#1b9a4b;color:#fff}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:10px 16px;border-bottom:1px solid var(--line);scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);padding:7px 13px;border-radius:20px;font-family:var(--disp);font-size:12px;letter-spacing:.5px}
+section{padding:4px 16px}
+h2{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:700;font-size:19px;letter-spacing:1.5px;margin:26px 0 10px;color:var(--acc)}
+h2::before{content:"✦";color:var(--gold);font-size:13px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.it{display:flex;align-items:center;gap:11px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:12px;margin-bottom:9px}
+.dot{width:15px;height:15px;border:1.5px solid;border-radius:3px;flex:none;display:grid;place-items:center}
+.dot i{width:7px;height:7px;border-radius:50%}
+.v{color:#1b9a4b}.v i{background:#1b9a4b}.n{color:#c8372d}.n i{background:#c8372d}
+.nm{flex:1;font-size:19px;font-weight:700;line-height:1.2}
+.pr{font-family:var(--pf);font-weight:500;font-size:15px;margin-top:3px;color:var(--acc)}
+.add{border:1.5px solid var(--acc);color:var(--acc);background:transparent;font-family:var(--disp);font-weight:700;letter-spacing:1px;border-radius:8px;padding:9px 20px;font-size:13px;cursor:pointer;text-transform:uppercase}
+.st{display:flex;align-items:center;background:var(--acc);border-radius:8px;color:var(--on);font-family:var(--pf)}
+.st button{border:0;background:none;color:inherit;font-size:20px;width:34px;height:34px;cursor:pointer}
+.st b{min-width:20px;text-align:center}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#bar{position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:2px solid var(--gold);display:none;z-index:8}
+#bar button{width:100%;border:0;background:var(--acc);color:var(--on);font-family:var(--disp);font-size:15px;font-weight:700;letter-spacing:1px;border-radius:12px;padding:15px;display:flex;justify-content:space-between;cursor:pointer}
+#sheet{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;z-index:10;align-items:flex-end}
+#sheet.on{display:flex}
+#pan{background:var(--bg);width:100%;max-height:88%;overflow:auto;border-radius:18px 18px 0 0;border-top:3px double var(--gold);padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px))}
+.row{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row span:first-child{flex:1;font-weight:700}
+textarea{width:100%;margin:12px 0 4px;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-family:var(--serif);font-size:18px}
+.tot{display:flex;justify-content:space-between;font-family:var(--pf);font-weight:700;font-size:19px;margin:10px 0}
+.wa{width:100%;border:0;background:var(--wa);color:#fff;font-family:var(--disp);font-size:15px;letter-spacing:1px;font-weight:700;border-radius:12px;padding:15px;cursor:pointer}
+.er{color:#c8372d;font-size:16px;min-height:20px;margin:4px 0}
+.x{float:right;border:0;background:none;color:var(--ink);font-size:28px;cursor:pointer}
+</style></head><body>
+<header>
+<button id="th" aria-label="Switch theme">☾ Dark</button>
+<div class="crest">♛</div>
+<h1>Ronit’s Café</h1>
+<div class="sub">Fine flavours from around the world</div>
+<div class="orn">✦ ✦ ✦</div>
+<div class="tb"><label for="tn">Table No.</label><input id="tn" type="number" inputmode="numeric" min="1" placeholder="–"></div>
+</header>
+<div class="tools"><input id="q" type="search" placeholder="Search the menu…" aria-label="Search the menu"><button id="vg">Veg only</button></div>
+<nav id="nav"></nav><main id="menu"></main>
+<div id="bar"><button id="open"><span id="cnt"></span><span id="amt"></span></button></div>
+<div id="sheet"><div id="pan">
+<button class="x" id="close" aria-label="Close">×</button>
+<h2 style="margin-top:0">Your order</h2><div id="lines"></div>
+<textarea id="note" rows="2" placeholder="Any note? (less spicy, no onion…)"></textarea>
+<div class="tot"><span>Total</span><span id="tot"></span></div>
+<div class="er" id="er"></div>
+<button class="wa" id="send">Order on WhatsApp</button>
+</div></div>
+<script>
+var PHONE="919332727610";
+// [name, price in ₹, 1 = veg / 0 = non-veg]
+var M=[
+["Indian",[["Paneer Butter Masala",260,1],["Dal Makhani",220,1],["Chole Bhature",160,1],["Masala Dosa",130,1],["Veg Biryani",210,1],["Chicken Biryani",260,0],["Butter Chicken",320,0],["Rogan Josh (Mutton)",390,0],["Butter Naan",45,1],["Samosa (2 pcs)",50,1]]],
+["Chinese",[["Veg Hakka Noodles",160,1],["Chicken Hakka Noodles",200,0],["Veg Manchurian",170,1],["Chilli Chicken",240,0],["Veg Fried Rice",150,1],["Egg Fried Rice",170,0],["Veg Momos (8 pcs)",100,1],["Chicken Momos (8 pcs)",130,0],["Hot &amp; Sour Soup",110,1],["Kung Pao Chicken",280,0]]],
+["Italian",[["Margherita Pizza",250,1],["Farmhouse Pizza",320,1],["Pepperoni Pizza",380,0],["Penne Arrabbiata",260,1],["Spaghetti Carbonara",340,0],["Lasagna",360,0],["Mushroom Risotto",330,1],["Garlic Bread with Cheese",140,1],["Bruschetta",160,1]]],
+["Mexican",[["Veg Burrito",230,1],["Chicken Burrito",280,0],["Nachos with Cheese Dip",190,1],["Veg Quesadilla",220,1],["Chicken Quesadilla",270,0],["Chicken Tacos (3 pcs)",260,0],["Veg Tacos (3 pcs)",220,1],["Guacamole &amp; Chips",200,1]]],
+["Thai &amp; Vietnamese",[["Thai Green Curry (Veg)",290,1],["Thai Red Curry (Chicken)",340,0],["Pad Thai Noodles",300,1],["Tom Yum Soup",190,0],["Tom Kha Soup",180,1],["Veg Spring Rolls",150,1],["Pho (Chicken)",320,0],["Vietnamese Banh Mi",230,0]]],
+["Japanese &amp; Korean",[["Veg Sushi Roll (8 pcs)",290,1],["Salmon Sushi Roll (8 pcs)",460,0],["Chicken Ramen",340,0],["Veg Ramen",300,1],["Chicken Katsu Curry",360,0],["Bibimbap (Veg)",310,1],["Korean Fried Chicken",340,0],["Kimchi Fried Rice",260,1],["Tteokbokki",240,1]]],
+["American &amp; Fast Food",[["Classic Veg Burger",150,1],["Chicken Cheese Burger",210,0],["Peri Peri Fries",120,1],["Chicken Wings (6 pcs)",260,0],["Grilled Cheese Sandwich",140,1],["Club Sandwich",220,0],["Hot Dog",170,0],["Mac &amp; Cheese",230,1],["BBQ Chicken Wrap",210,0]]],
+["Middle Eastern &amp; Mediterranean",[["Falafel Wrap",180,1],["Hummus with Pita",190,1],["Chicken Shawarma",200,0],["Chicken Shish Tawook",320,0],["Greek Salad",210,1],["Moussaka (Veg)",300,1],["Mutton Kebab Platter",420,0],["Tabbouleh",170,1]]],
+["Continental &amp; French",[["Grilled Chicken with Veggies",360,0],["Fish &amp; Chips",380,0],["Cream of Mushroom Soup",150,1],["Caesar Salad",230,1],["French Onion Soup",190,1],["Croque Monsieur",260,0],["Ratatouille",290,1],["Steak with Mashed Potato",520,0]]],
+["Desserts",[["Chocolate Brownie",120,1],["Brownie with Ice Cream",170,1],["Tiramisu",210,1],["New York Cheesecake",220,1],["Crêpe with Nutella",160,1],["Gulab Jamun (2 pcs)",70,1],["Rasmalai (2 pcs)",90,1],["Churros with Chocolate",150,1],["Ice Cream Scoop",70,1]]],
+["Coffee &amp; Tea",[["Espresso",90,1],["Cappuccino",130,1],["Café Latte",140,1],["Cold Coffee",150,1],["Masala Chai",40,1],["Green Tea",70,1],["Darjeeling Tea",60,1],["Hot Chocolate",150,1]]],
+["Cold Drinks &amp; Shakes",[["Fresh Lime Soda",70,1],["Mango Lassi",90,1],["Oreo Shake",170,1],["Chocolate Shake",170,1],["Mojito (Virgin)",150,1],["Blue Lagoon",150,1],["Fresh Orange Juice",100,1],["Soft Drink (300 ml)",40,1],["Packaged Water",20,1]]]
+];
+var cart={},flat=[],menu=document.getElementById("menu"),nav=document.getElementById("nav");
+M.forEach(function(c,ci){
+  var a=document.createElement("a");a.href="#c"+ci;a.innerHTML=c[0];a.onclick=function(e){e.preventDefault();document.getElementById("c"+ci).scrollIntoView({behavior:"smooth"})};nav.appendChild(a);
+  var s=document.createElement("section");s.id="c"+ci;
+  var h='<h2>'+c[0]+'</h2>';
+  c[1].forEach(function(it){
+    var i=flat.length;flat.push({n:it[0].replace(/&amp;/g,"&"),p:it[1]});
+    h+='<div class="it"><span class="dot '+(it[2]?"v":"n")+'" title="'+(it[2]?"Veg":"Non-veg")+'"><i></i></span><div class="nm">'+it[0]+'<div class="pr">₹'+it[1]+'</div></div><div id="b'+i+'"></div></div>';
+  });
+  s.innerHTML=h;menu.appendChild(s);
+});
+function ctl(i){
+  var q=cart[i]||0;
+  return q?'<div class="st"><button onclick="ch('+i+',-1)" aria-label="Remove one">−</button><b>'+q+'</b><button onclick="ch('+i+',1)" aria-label="Add one">+</button></div>':'<button class="add" onclick="ch('+i+',1)">Add</button>';
+}
+flat.forEach(function(_,i){document.getElementById("b"+i).innerHTML=ctl(i)});
+function ch(i,d){
+  cart[i]=Math.max(0,(cart[i]||0)+d);if(!cart[i])delete cart[i];
+  document.getElementById("b"+i).innerHTML=ctl(i);sum();
+  if(document.getElementById("sheet").classList.contains("on"))lines();
+}
+function sum(){
+  var c=0,t=0;for(var k in cart){c+=cart[k];t+=cart[k]*flat[k].p}
+  document.getElementById("bar").style.display=c?"block":"none";
+  document.getElementById("cnt").textContent="View order ("+c+(c==1?" item)":" items)");
+  document.getElementById("amt").textContent="₹"+t;
+  document.getElementById("tot").textContent="₹"+t;return t;
+}
+function lines(){
+  var h="";for(var k in cart){h+='<div class="row"><span>'+flat[k].n+'<br><small>₹'+flat[k].p+' each</small></span><div class="st"><button onclick="ch('+k+',-1)">−</button><b>'+cart[k]+'</b><button onclick="ch('+k+',1)">+</button></div><span>₹'+cart[k]*flat[k].p+'</span></div>'}
+  document.getElementById("lines").innerHTML=h||"<p>Your order is empty.</p>";
+  if(!h)document.getElementById("sheet").classList.remove("on");
+}
+document.getElementById("open").onclick=function(){lines();document.getElementById("sheet").classList.add("on")};
+document.getElementById("close").onclick=function(){document.getElementById("sheet").classList.remove("on")};
+// Table number: from link (#table-5, #5 or ?table=5) or typed in
+var tn=document.getElementById("tn"),m=(location.hash+" "+location.search).match(/(?:table[-=_]?|#|\?t=)(\d{1,3})/i);
+if(m)tn.value=m[1];
+window.addEventListener("hashchange",function(){var x=location.hash.match(/(\d{1,3})/);if(x)tn.value=x[1]});
+document.getElementById("send").onclick=function(){
+  var t=tn.value.trim(),er=document.getElementById("er");
+  if(!t){er.textContent="Enter your table number at the top of the menu.";document.getElementById("sheet").classList.remove("on");tn.focus();return}
+  er.textContent="";
+  var d=new Date(),hh=("0"+d.getHours()).slice(-2),mm=("0"+d.getMinutes()).slice(-2),id="T"+t+"-"+hh+mm;var msg="*New order #"+id+"*\nTable "+t+" | "+hh+":"+mm+"\n\n",n=1,total=0,items=[];
+  for(var k in cart){var l=cart[k]*flat[k].p;total+=l;items.push({name:flat[k].n,qty:cart[k],price:flat[k].p});msg+=(n++)+". "+flat[k].n+" × "+cart[k]+" = ₹"+l+"\n"}
+  msg+="\n*Total: ₹"+total+"*";
+  var note=document.getElementById("note").value.trim();if(note)msg+="\nNote: "+note;
+  try{fetch("/.netlify/functions/order",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:id,table:t,items:items,total:total,note:note}),keepalive:true})}catch(e){}
+  var u="https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg);
+  var w=window.open(u,"_blank");if(!w)location.href=u;
+};
+
+var R=document.documentElement,thb=document.getElementById("th");
+function dk(){var a=R.getAttribute("data-theme");return a?a=="dark":matchMedia("(prefers-color-scheme:dark)").matches}
+function lab(){thb.textContent=dk()?"☀ Light":"☾ Dark"}
+thb.onclick=function(){R.setAttribute("data-theme",dk()?"light":"dark");lab()};lab();
+function flt(){
+  var q=document.getElementById("q").value.toLowerCase().trim(),vo=document.getElementById("vg").classList.contains("on");
+  document.querySelectorAll(".it").forEach(function(e){
+    var ok=e.querySelector(".nm").textContent.toLowerCase().indexOf(q)>-1&&(!vo||e.querySelector(".dot").classList.contains("v"));
+    e.style.display=ok?"":"none"});
+  M.forEach(function(_,i){var s=document.getElementById("c"+i),any=[].some.call(s.querySelectorAll(".it"),function(e){return e.style.display!="none"});s.style.display=any?"":"none"});
+}
+document.getElementById("q").oninput=flt;
+document.getElementById("vg").onclick=function(){this.classList.toggle("on");flt()};
+</script></body></html>
